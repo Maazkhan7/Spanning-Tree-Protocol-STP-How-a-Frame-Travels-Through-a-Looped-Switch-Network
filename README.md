@@ -85,7 +85,7 @@ Redundant links are good for uptime, but in Ethernet a loop without protection i
                           Fa0/3 ──── Fa0/3
 ```
 
-> 📸 *Add your topology screenshot here:* `![Topology](images/topology.png)`
+![Topology](images/06-stp-working.png)
 
 **Legend**
 
@@ -182,7 +182,7 @@ Reply from 192.168.1.3: bytes=32 time<1ms TTL=128   (x4)
 | TTL | **128** | Never decremented, so the traffic stayed inside one broadcast domain (no router) |
 | Time | **<1 ms** | Pure switching, no routing delay |
 
-> 📸 `![Stage 1](images/01-ping-test.png)`
+![Stage 1](images/01-ping-test.png)
 
 ---
 
@@ -220,7 +220,7 @@ Vlan    Mac Address       Type        Ports
 
 > 💬 **Annotation in the lab:** *"packet out in this link"* → Fa0/1
 
-> 📸 `![Stage 2](images/02-swa-mac-table.png)`
+![Stage 2](images/02-swa-mac-table.png)
 
 ---
 
@@ -250,7 +250,7 @@ Vlan    Mac Address       Type        Ports
 
 > 💬 **Annotation in the lab:** *"CAM table data exchange in this port"* → Fa0/3
 
-> 📸 `![Stage 3](images/03-swc-mac-table.png)`
+![Stage 3](images/03-swc-mac-table.png)
 
 ---
 
@@ -279,7 +279,7 @@ Vlan    Mac Address       Type        Ports
 
 > 💬 **Annotation in the lab:** *"This is Destination"*
 
-> 📸 `![Stage 4](images/04-swb-mac-table.png)`
+![Stage 4](images/04-swb-mac-table.png)
 
 ---
 
@@ -307,7 +307,7 @@ Vlan    Mac Address       Type        Ports
 
 > 💬 **Annotation in the lab:** *"Now you can see all update just receive on port F0/1"*
 
-> 📸 `![Stage 5](images/05-swa-recheck.png)`
+![Stage 5](images/05-swa-recheck.png)
 
 ---
 
@@ -324,7 +324,7 @@ The final annotated diagram summarizes the whole lab.
  SW-A Fa0/2 ✖✖✖ SW-B Fa0/2     🟠 blocked by STP (shorter-looking path is NOT used)
 ```
 
-> 📸 `![STP Working](images/06-stp-working.png)`
+![STP Working](images/06-stp-working.png)
 
 ---
 
